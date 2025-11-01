@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mendu Nikhita Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background-color: #fff7e9;
+      color: #222;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .navbar {
+      background-color: rgb(255, 192, 227);
+      border-radius: 8px;
+      margin: 1rem;
+    }
+    .navbar-brand {
+      font-weight: 700;
+      color: black !important;
+    }
+    .nav-link {
+      color: black !important;
+      font-weight: 500;
+    }
+    .nav-link:hover {
+      text-decoration: underline;
+    }
+
+    .hero {
+      padding: 2rem 1rem;
+    }
+    .hero img {
+      border: 2px solid #000;
+      border-radius: 10px;
+      width: 100%;
+      max-width: 250px;
+    }
+    .btn-custom {
+      background-color: rgba(255, 166, 0, 0.7);
+      color: black;
+      border: 1px solid black;
+    }
+    .btn-custom:hover {
+      background-color: black;
+      color: rgba(255, 166, 0, 0.8);
+    }
+
+    .about {
+      background-color: rgba(0, 0, 255, 0.6);
+      color: white;
+      padding: 2rem;
+      border-radius: 8px;
+      margin-top: 2rem;
+    }
+
+    .projects {
+      padding: 3rem 1rem;
+    }
+    .card {
+      transition: transform 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .skills {
+      background-color: #ffb3a7;
+      padding: 2rem;
+      border-radius: 8px;
+      color: #000;
+    }
+    .contact-form {
+      background-color: #ffb3a7;
+      padding: 2rem;
+      border-radius: 8px;
+      color: black;
+    }
+
+    
+  </style>
+</head>
+
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-light sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">Mendu Nikhita</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero container text-center text-md-start">
+    <div class="row align-items-center">
+      <div class="col-md-7 mb-4 mb-md-0">
+        <h1>Hi, I'm <strong>Mendu Nikhita</strong></h1>
+        <p>A Frontend Developer passionate about creating beautiful and responsive web experiences.</p>
+        <button class="btn btn-custom">View My Work</button>
+      </div>
+      <div class="col-md-5 text-center">
+        <img src="images/image.jpg" alt="Profile Photo">
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about container">
+    <h2>About Me</h2>
+    <p>I am a passionate web developer who enjoys building user-friendly and visually appealing websites using modern technologies like HTML, CSS, JavaScript, and React.</p>
+    <button class="btn btn-light border-dark">Download Resume</button>
+  </section>
+
+  <section id="projects" class="projects container">
+    <h2 class="text-center mb-4">Projects</h2>
+    <div class="row g-4 justify-content-center">
+
+      <div class="col-md-4 col-sm-6">
+        <div class="card h-100">
+          <img src="https://img.freepik.com/premium-vector/weather-climate-vocabulary-with-cute-cartoon-characters-kids_535862-1422.jpg?w=740&q=80"
+            class="card-img-top" alt="Weather App">
+          <div class="card-body">
+            <h5 class="card-title">Weather App</h5>
+            <p class="card-text">A weather application built using HTML, CSS and JavaScript.</p>
+          </div>
+          <div class="card-footer text-center bg-transparent border-0">
+            <a href="https://weather-app-using-js-omega.vercel.app/" class="btn btn-sm btn-custom me-2">Live</a>
+            <a href="#" class="btn btn-sm btn-outline-dark">Code</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-sm-6">
+        <div class="card h-100">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRm90WWDNCxaL1zrIgGIh6txjt1_02SQkjuqA&s"
+            class="card-img-top" alt="Yesstyle Website">
+          <div class="card-body">
+            <h5 class="card-title">Yesstyle Website</h5>
+            <p class="card-text">Built an e-commerce site using HTML, CSS, and Bootstrap for responsiveness.</p>
+          </div>
+          <div class="card-footer text-center bg-transparent border-0">
+            <a href="https://project-on-bootstrap.vercel.app/" class="btn btn-sm btn-custom me-2">Live</a>
+            <a href="#" class="btn btn-sm btn-outline-dark">Code</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-sm-6">
+        <div class="card h-100">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_RI_URf2mCw7yW54MhycEzB9VCeTSyZZ7ww&s"
+            class="card-img-top" alt="Hospital Management">
+          <div class="card-body">
+            <h5 class="card-title">Hospital Management</h5>
+            <p class="card-text">Fetched Doctors and Patients lists using HTML, CSS, JS and React.</p>
+          </div>
+          <div class="card-footer text-center bg-transparent border-0">
+            <a href="https://doctors-and-patients.vercel.app/Home" class="btn btn-sm btn-custom me-2">Live</a>
+            <a href="#" class="btn btn-sm btn-outline-dark">Code</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="contact" class="container my-5">
+    <div class="row g-4">
+      <div class="col-md-6">
+        <div class="skills h-100">
+          <h2>Skills</h2>
+          <ul class="list-unstyled mt-3">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>React</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="col-md-6">
+        <div class="contact-form h-100">
+          <h2>Contact</h2>
+          <form>
+            <div class="mb-3">
+              <input type="text" class="form-control" placeholder="Name" required>
+            </div>
+            <div class="mb-3">
+              <input type="email" class="form-control" placeholder="Email" required>
+            </div>
+            <button type="submit" class="btn btn-custom">Send</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ 
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
